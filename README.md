@@ -1,0 +1,31 @@
+# ai-workflow
+
+My personal collection of Claude Code skills.
+
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| `grill-me` | Relentless interview that stress-tests a plan or design. Thin entry point; the logic lives in `grilling`. |
+| `grilling` | The interview itself: builds a design tree and asks the open frontier of questions each round, with a recommended answer for each. |
+| `code-review` | Two-axis review of the diff since a fixed point: Standards (repo coding standards) and Spec (originating issue), run as parallel sub-agents. |
+
+## Install
+
+Whole repo:
+
+```bash
+npx skills add <github-user>/ai-workflow
+```
+
+One skill:
+
+```bash
+npx skills add <github-user>/ai-workflow --skill grill-me
+```
+
+Or copy a folder from `skills/` into `~/.claude/skills/`. Install `grill-me` and `grilling` together.
+
+## Attribution
+
+`grill-me`, `grilling` and `code-review` are vendored from [mattpocock/skills](https://github.com/mattpocock/skills) under the MIT License. See `THIRD_PARTY_NOTICES.md` for the pinned commit and local changes.
