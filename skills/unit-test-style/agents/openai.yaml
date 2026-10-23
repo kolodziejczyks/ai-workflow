@@ -1,0 +1,3 @@
+interface:
+  display_name: "Unit test style"
+  short_description: "How a finished unit test should read and be structured"
