@@ -29,3 +29,7 @@ Or copy a folder from `skills/` into `~/.claude/skills/`. Install `grill-me` and
 ## Attribution
 
 `grill-me`, `grilling` and `code-review` are vendored from [mattpocock/skills](https://github.com/mattpocock/skills) under the MIT License. See `THIRD_PARTY_NOTICES.md` for the pinned commit and local changes.
+
+## License
+
+MIT, see `LICENSE`. Vendored third-party skills keep their own notices as listed above.
