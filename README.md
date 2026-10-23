@@ -15,13 +15,13 @@ My personal collection of Claude Code skills.
 Whole repo:
 
 ```bash
-npx skills add <github-user>/ai-workflow
+npx skills add kolodziejczyks/ai-workflow
 ```
 
 One skill:
 
 ```bash
-npx skills add <github-user>/ai-workflow --skill grill-me
+npx skills add kolodziejczyks/ai-workflow --skill grill-me
 ```
 
 Or copy a folder from `skills/` into `~/.claude/skills/`. Install `grill-me` and `grilling` together.
