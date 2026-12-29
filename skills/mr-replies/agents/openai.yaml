@@ -1,0 +1,3 @@
+interface:
+  display_name: "MR replies"
+  short_description: "Draft review-thread replies and track promised changes"
