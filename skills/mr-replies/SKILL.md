@@ -21,7 +21,8 @@ Works the same for GitLab merge requests and GitHub pull requests. Read and post
    - **Agree, and the user asked for the fix:** make the change, commit it, then write the reply in the past tense with the short SHA: "Fixed in `1a2b3c4`: …".
    - **Agree, fix not made yet:** write it as a plan, plainly marked as not done ("To do in this MR: …"), and add it to the ledger.
    - **Disagree or explain:** state the reason with the file or spec that backs it.
+   - **Needs verification elsewhere:** say what has to be checked and where, without agreeing or disagreeing yet.
 
-5. **Post only when the user orders it.** Drafts stay in chat until then. Post each reply to its own thread and leave resolving to the user.
+5. **Post only when the user orders it.** Drafts stay in chat until then. Before posting a reply that quotes a SHA, check that the commit is on the remote branch; if it is not, ask the user to approve the push first. Post each reply to its own thread and leave resolving to the user.
 
 6. **Close with the ledger.** End the turn with a list of every open promise: earlier ones from step 2 and new ones from step 4, each with its thread and the change it promises. Offer to implement them now. An empty ledger is stated as such ("no open promises").

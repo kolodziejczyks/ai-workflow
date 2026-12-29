@@ -46,7 +46,7 @@ Or copy a folder from `skills/` into `~/.claude/skills/`. Some skills call other
 | `grill-me` | `grilling` |
 | `grill-with-docs` | `grilling`, `domain-modeling` |
 | `improve-codebase-architecture` | `codebase-design`, `grilling`, `domain-modeling` |
-| `implement-spec` | `tdd`, `code-review` |
+| `implement-spec` | `tdd`, `code-review`, `codebase-design` |
 | `tdd` | `codebase-design` |
 | `retro` | `writing-for-agents` |
 
