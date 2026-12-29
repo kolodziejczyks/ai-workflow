@@ -19,7 +19,7 @@ My personal collection of Claude Code skills.
 | `to-tickets` | Breaks a plan or spec into vertical-slice tickets, each declaring what blocks it. |
 | `implement-spec` | Implements a spec and its tickets on one integration branch, with a sub-agent in its own worktree per ticket. |
 | `tdd` | Red-green reference: what a good test is, which seams to test at, and the anti-patterns. Used by `implement-spec`. |
-| `mr-replies` | Drafts replies to MR/PR review threads, checks that every change promised in an earlier reply was committed, and ends with a list of open promises. |
+| `mr-replies` | **Work in progress.** Drafts replies to MR/PR review threads, checks that every change promised in an earlier reply was committed, and ends with a list of open promises. |
 | `handoff` | Compacts the current conversation into a handoff document for a fresh agent. |
 | `retro` | Retrospective on a coding session: what to change in the agent's environment so the next run goes better. |
 | `wait-what` | Asks the agent to re-pitch its last message in simpler language, with the missing context. |
