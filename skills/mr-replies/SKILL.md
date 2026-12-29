@@ -20,18 +20,22 @@ Works the same for GitLab merge requests and GitHub pull requests. Read and post
    - **Check behaviour by running it.** A question about what a user, a browser or another program sees is not answered by reading the code. Run it, or say that it is unchecked.
    - **Do not defend an assumption.** "The rest of the code does it too" shows a habit, not a requirement. Before answering "no change needed", check whether the value is a rule or only happens to hold today.
 
-   Done when every unanswered thread has a verdict: agree, disagree with a reason, or needs verification outside this repository.
+   Done when every unanswered thread has a verdict: agree, disagree with a reason, or needs verification you could not do here.
 
-4. **Draft.** Write in the thread's language, or the one the user prefers for MR comments. Keep it short: when the diff shows the change by itself, "done" with the SHA is enough. If the user marks AI-drafted replies with a signature, end each draft with it on its own line.
+4. **Draft.** Write in the language the user prefers for MR comments, otherwise in the thread's language. Keep it short: when the diff shows the change by itself, "done" with the SHA is enough. If the user marks AI-drafted replies with a signature, end each draft with it on its own line.
    - **Agree, and the user asked for the fix:** make the change, commit it, then write the reply in the past tense with the short SHA: "Fixed in `1a2b3c4`: …".
-   - **Agree, fix not made yet:** write it as a plan, plainly marked as not done ("To do in this MR: …"), and add it to the ledger. Plan only what the user has agreed to. Never write "I'll check" for them: do the check now, or bring it to the user as an open question.
+   - **Agree, fix not made yet:** write it as a plan, plainly marked as not done ("To do in this MR: …"), and add it to the ledger. If the user has not agreed to the change yet, ask before drafting the plan. Never write "I'll check" for them: do the check now, or bring it to the user as an open question.
    - **Disagree or explain:** state the reason with the file or spec that backs it. Before writing that something can't be done, list what actually blocks it; if it is possible at a cost, name the cost.
-   - **Needs verification elsewhere:** say what has to be checked and where, without agreeing or disagreeing yet.
+   - **Needs verification elsewhere:** say what has to be checked and who can confirm it, without agreeing or disagreeing yet and without promising the check on the user's behalf.
 
-   When a fix is made, look for the same problem in the rest of the MR before calling the thread done. When the reply depends on another thread, link to that comment instead of writing "see the other thread".
+   When a fix is made, look for the same problem in the rest of the MR and report what you find to the user before calling the thread done. When the reply depends on another thread, link to that comment instead of writing "see the other thread".
 
    Show the drafts with a status per thread: what the reviewer asked, whether the code is changed, committed and pushed, and whether the reply is only drafted or already posted.
 
-5. **Post only when the user orders it.** Drafts stay in chat until then. Drafts go stale when the code changes after they were written, so check each one against the branch tip first, and show the user any that had to change in meaning before posting it. Before posting a reply that quotes a SHA, check that the commit is on the remote branch; if it is not, ask the user to approve the push first. Post each reply to its own thread and leave resolving to the user.
+5. **Post only when the user orders it.** Drafts stay in chat until then. Before posting, check two things:
+   - **The draft still matches the branch tip.** Drafts go stale when the code changes after they were written. Show the user any whose meaning had to change.
+   - **Any quoted SHA is on the remote branch.** If it is not, ask the user to approve the push first.
+
+   Post each reply to its own thread and leave resolving to the user.
 
 6. **Close with the ledger.** End the turn with a list of every open promise: earlier ones from step 2 and new ones from step 4, each with its thread and the change it promises. Offer to implement them now. An empty ledger is stated as such ("no open promises").
